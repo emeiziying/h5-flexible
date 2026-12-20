@@ -39,4 +39,4 @@
 
 # License
 
-[MIT](https://github.com/emeiziying/h5-flexible/blob/master/LICENSE)
+本项目由 emeiziying 持有授权权利的原创部分采用 [MITNC-1.0](./LICENSE)。mischa.zhang 的[旋转方向改动](https://github.com/emeiziying/h5-flexible/commit/c5008227c006f160b40111d578f034cdc31ac117)（含压缩版中的对应变更）仍采用 [MIT](./LICENSE-MIT)，不受 MITNC-1.0 条款限制。此前已经授予的 MIT 权利不变。
